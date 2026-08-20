@@ -1,0 +1,6 @@
+{
+  "name": "Dr Steven Auto Service LLC",
+  "description": "Professional automotive repair and service business website in Kissimmee, Florida featuring services, business hours, photo gallery, genuine reviews, location map, and service requests.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
